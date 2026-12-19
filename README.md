@@ -3,7 +3,7 @@ Este tutorial tem como objetivo desenvolver habilidades básicas na compreensão
 
 Os tópicos abordados são os seguintes: 
 
-1. [Introdução a linguagem Linux](./Linux)
+1. [Introdução a linguagem Linux e uso do Slurm](./Linux)
 2. [Montagem de genomas de novo](./GenomasDeReferência)
 3. [Controle de qualidade, Mapeamento e Chamada de Variantes](./QC_Mapeamento_ChamadadeVariantes)
 4. Análises de estrutura genômica
